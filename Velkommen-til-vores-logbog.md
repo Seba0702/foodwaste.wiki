@@ -172,7 +172,7 @@ Ordstyre = Sebastian
 I dag er der blevet programmeret, og et nyt github projekt med JavaFX er blevet sat up.
 https://github.com/Seba0702/javafxproject
 
-Vi er så småt gået i gang med at lave JavaFX.
+Vi er nu i gang med at lave JavaFX GUI til vores spil.
 
 Ordstyrer = Jakup
 Skribent = Mathias
