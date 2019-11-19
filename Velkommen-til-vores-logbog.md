@@ -169,6 +169,11 @@ Ordstyre = Sebastian
 
 # Tirsdag d. 19/11 2019 (Uge 47)
 
+I dag er der blevet programmeret, og et nyt github projekt med JavaFX er blevet sat up.
+https://github.com/Seba0702/javafxproject
+
+Vi er så småt gået i gang med at lave JavaFX.
+
 Ordstyrer = Jakup
 Skribent = Mathias
 Referent Emine
