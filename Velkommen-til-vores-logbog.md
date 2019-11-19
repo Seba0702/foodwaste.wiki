@@ -176,4 +176,4 @@ Vi er nu i gang med at lave JavaFX GUI til vores spil.
 
 Ordstyrer = Jakup
 Skribent = Mathias
-Referent Emine
+Referent = Emine
