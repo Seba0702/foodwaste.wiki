@@ -148,8 +148,8 @@ Ordstyrer = Mathias
 Skribent = 
 Referent =
 
-# Tirsdag d. 5/11
-2019 (Uge 45)
+# Tirsdag d. 5/11 2019 (Uge 45)
+
 
 
 
@@ -158,3 +158,17 @@ Ordstyrer = Mark
 Skribent =
 Referent = 
 
+# Fredag d. 15/11 2019 (Uge 46)
+
+I dag blev der programmeret videre, og første iteration af kode og rapport blev afsendt.
+
+## Til næste gang:
+Programmering og rapportskrivning
+
+Ordstyre = Sebastian
+
+# Tirsdag d. 19/11 2019 (Uge 47)
+
+Ordstyrer = Jakup
+Skribent = Mathias
+Referent Emine
