@@ -177,3 +177,11 @@ Vi er nu i gang med at lave JavaFX GUI til vores spil.
 Ordstyrer = Jakup
 Skribent = Mathias
 Referent = Emine
+
+# Fredag d. 22/11 2019 (Uge 47)
+
+Vi lavede videre på vores program.
+
+Ordstyrer = 
+Skribent = 
+Referent =
