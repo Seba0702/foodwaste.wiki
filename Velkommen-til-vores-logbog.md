@@ -183,5 +183,5 @@ Referent = Emine
 Vi lavede videre på vores program.
 
 Ordstyrer = 
-Skribent = 
+Skribent = Jakup
 Referent =
