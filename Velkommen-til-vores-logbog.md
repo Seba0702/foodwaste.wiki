@@ -187,3 +187,10 @@ Skribent = Jakup
 Referent =
 
 # Tirsdag d. 26/11 2019 (Uge 48)
+
+Tre-lags-arkitektur er ikke nødvendigt.
+
+Noter til rapport:
+UML Klassediagram til rapport
+Under design:
+Begrunde vores valg af systemer i spil. Og hvordan relatere det til vores verdensmål.
