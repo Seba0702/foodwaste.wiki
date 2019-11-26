@@ -190,6 +190,8 @@ Referent =
 
 Tre-lags-arkitektur er ikke nødvendigt.
 
+Lav game til singleton, og være et god-objekt med alle instancer. Så den kan bruges til UI.
+
 Noter til rapport:
 UML Klassediagram til rapport
 Under design:
