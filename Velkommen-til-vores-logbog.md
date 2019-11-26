@@ -185,3 +185,5 @@ Vi lavede videre på vores program.
 Ordstyrer = 
 Skribent = Jakup
 Referent =
+
+# Tirsdag d. 26/11 2019 (Uge 48)
