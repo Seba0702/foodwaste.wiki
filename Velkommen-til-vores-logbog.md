@@ -196,3 +196,7 @@ Noter til rapport:
 UML Klassediagram til rapport
 Under design:
 Begrunde vores valg af systemer i spil. Og hvordan relatere det til vores verdensmål.
+
+# Fredag d. 29/11 2019 (Uge 48)
+
+Vi har lavet videre på både konsol og JavaFX versionen af vores spil. Der er også blevet vedtaget valg vedrørende baggrundsbillederne til vores forskellige rum.
