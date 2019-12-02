@@ -200,3 +200,7 @@ Begrunde vores valg af systemer i spil. Og hvordan relatere det til vores verden
 # Fredag d. 29/11 2019 (Uge 48)
 
 Vi har lavet videre på både konsol og JavaFX versionen af vores spil. Der er også blevet vedtaget valg vedrørende baggrundsbillederne til vores forskellige rum.
+
+# Mandag 02/12 2019 (Uge 49)
+
+Vi har lavet videre på JavaFX.
