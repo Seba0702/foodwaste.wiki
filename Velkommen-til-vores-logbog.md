@@ -204,3 +204,19 @@ Vi har lavet videre på både konsol og JavaFX versionen af vores spil. Der er o
 # Mandag 02/12 2019 (Uge 49)
 
 Vi har lavet videre på JavaFX.
+
+# Tirsdag 03/12 2019 (Uge 49)
+
+Vi har lavet videre på JavaFX.
+
+# Torsdag 05/12 2019 (Uge 49)
+
+Vi har lavet videre på JavaFX.
+
+# Mandag 09/12 2019 (Uge 50)
+
+Vi har lavet videre på JavaFX.
+
+# Tirsdag 10/12 2019 (Uge 50)
+
+Vi har lavet videre på JavaFX.
