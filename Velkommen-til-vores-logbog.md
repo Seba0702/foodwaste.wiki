@@ -220,3 +220,16 @@ Vi har lavet videre på JavaFX.
 # Tirsdag 10/12 2019 (Uge 50)
 
 Vi har lavet videre på JavaFX.
+
+# Torsdag 12/12 2019 (Uge 50)
+
+Programmet er blevet færdigt og afleveret.
+
+# Mandag 16/12 2019 (Uge 51)
+
+Vi har arbejdet på rapporten
+
+# Tirsdag 17/12 2019 (Uge 51)
+
+Der er blevet arbejdet videre med rapporten.
+
